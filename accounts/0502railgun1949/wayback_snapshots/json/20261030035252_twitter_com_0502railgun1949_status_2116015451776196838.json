@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596405792315691008",
+    "conversation_id": "2116007736748196231",
+    "created_at": "2026-10-30T03:52:52.000Z",
+    "display_text_range": [
+      7,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T04:52:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116015451776196838"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2114627476546875392",
+          "start": 0,
+          "username": "zf45f"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116015451776196838",
+    "in_reply_to_user_id": "2114627476546875392",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116011587010281576",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zf45f 我本科畢業至少是2032年了\n不知道不知道不知道"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596405792315691008",
+        "conversation_id": "2116007736748196231",
+        "created_at": "2026-10-30T03:52:52.000Z",
+        "display_text_range": [
+          7,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T04:52:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116015451776196838"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2114627476546875392",
+              "start": 0,
+              "username": "zf45f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116015451776196838",
+        "in_reply_to_user_id": "2114627476546875392",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116011587010281576",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zf45f 我本科畢業至少是2032年了\n不知道不知道不知道"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2114627476546875392",
+        "conversation_id": "2116007736748196231",
+        "created_at": "2026-10-30T03:37:30.000Z",
+        "display_text_range": [
+          17,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T04:37:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116011587010281576"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1596405792315691008",
+              "start": 0,
+              "username": "0502railgun1949"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116011587010281576",
+        "in_reply_to_user_id": "1596405792315691008",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116007736748196231",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0502railgun1949 我学的专业就是精神医学，只能说精神科再往前几年都还算可以，现在的环境下也不行了，等到我毕业还不知道又是什么样子"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T07:31:03.000Z",
+        "description": "诗歌、海鸥、二十一只鸡骑兵\nMarxist/不登校/精神病学MAX/16years old/友跨/精神药品不懂的可以问我哦，但是要听医生的话/INTP/树洞树洞/对危机干预有一点点经验/诗歌/文学/摄影@wenqing18973238谢谢您\n要做一辈子学生 莫负古圣贤，效历朝英雄。\n欢迎找我聊天",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 101,
+                "username": "wenqing18973238"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marxists.org/chinese/marx-e…",
+                "end": 23,
+                "expanded_url": "https://www.marxists.org/chinese/marx-engels2/index.htm",
+                "start": 0,
+                "url": "https://t.co/N36TQnD44j"
+              }
+            ]
+          }
+        },
+        "id": "1596405792315691008",
+        "is_identity_verified": false,
+        "location": "深圳邮政报刊亭",
+        "most_recent_tweet_id": "2116015451776196838",
+        "name": "御坂 O.o 雪春📕 （雪似梅花）爱这个世界nitrite",
+        "pinned_tweet_id": "2021104208767057922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596405792315691008/1770209952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998589009828917251/wJgv4WLO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1286,
+          "following_count": 696,
+          "like_count": 17477,
+          "listed_count": 8,
+          "media_count": 1434,
+          "tweet_count": 13347
+        },
+        "url": "https://t.co/N36TQnD44j",
+        "username": "0502railgun1949",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-26T07:58:38.000Z",
+        "description": "06，INFJ，抑郁焦虑，情感漠视，偶尔会发疯\n\n人机别来烦我，不约，丑穷，除了身高体重没有优点，我是什么人我自己清楚，平时很正常，只想发表自己的看法，偶尔看h不聊s",
+        "id": "2114627476546875392",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116011587010281576",
+        "name": "终散于人海",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115671200986992640/QTZBkYAy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14,
+          "following_count": 69,
+          "like_count": 44,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 30
+        },
+        "url": "",
+        "username": "zf45f",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

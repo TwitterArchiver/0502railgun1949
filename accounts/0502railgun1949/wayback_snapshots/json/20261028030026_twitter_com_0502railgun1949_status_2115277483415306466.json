@@ -1,0 +1,292 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596405792315691008",
+    "conversation_id": "2115277483415306466",
+    "created_at": "2026-10-28T03:00:26.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T04:00:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115277483415306466"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/crossyangshe/s…",
+          "end": 60,
+          "expanded_url": "https://twitter.com/crossyangshe/status/2115126468615483823",
+          "start": 37,
+          "url": "https://t.co/PjNcWPBy6e"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115277483415306466",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115126468615483823",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "小時候最愛吃了\n每次我不想吃飯，就拿這個來當配菜吃\n現在感覺味道有點變了 https://t.co/PjNcWPBy6e"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2115126449648943104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVpwTK5bwAAA-wA.jpg",
+        "width": 3072
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2115126461548167168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVpwT3ObgAAx7YE.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596405792315691008",
+        "conversation_id": "2115277483415306466",
+        "created_at": "2026-10-28T03:00:26.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T04:00:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115277483415306466"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/crossyangshe/s…",
+              "end": 60,
+              "expanded_url": "https://twitter.com/crossyangshe/status/2115126468615483823",
+              "start": 37,
+              "url": "https://t.co/PjNcWPBy6e"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115277483415306466",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115126468615483823",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "小時候最愛吃了\n每次我不想吃飯，就拿這個來當配菜吃\n現在感覺味道有點變了 https://t.co/PjNcWPBy6e"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115126449648943104",
+            "3_2115126461548167168"
+          ]
+        },
+        "author_id": "1561806114274287616",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2115126468615483823",
+        "created_at": "2026-10-27T17:00:21.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T18:00:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115126468615483823"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/c3P8vMIxcT",
+              "end": 58,
+              "expanded_url": "https://x.com/crossyangshe/status/2115126468615483823/photo/1",
+              "media_key": "3_2115126449648943104",
+              "start": 35,
+              "url": "https://t.co/c3P8vMIxcT"
+            },
+            {
+              "display_url": "pic.x.com/c3P8vMIxcT",
+              "end": 58,
+              "expanded_url": "https://x.com/crossyangshe/status/2115126468615483823/photo/1",
+              "media_key": "3_2115126461548167168",
+              "start": 35,
+              "url": "https://t.co/c3P8vMIxcT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115126468615483823",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115126449648943104"
+          },
+          {
+            "media_key": "3_2115126461548167168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 528,
+          "like_count": 27,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好想吃鱼罐头，就下楼买了这个鱼罐头吃，上一次吃这个罐头还是在小学…… https://t.co/c3P8vMIxcT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T07:31:03.000Z",
+        "description": "诗歌、海鸥、二十一只鸡骑兵\nMarxist/不登校/精神病学MAX/16years old/友跨/精神药品不懂的可以问我哦，但是要听医生的话/INTP/树洞树洞/对危机干预有一点点经验/诗歌/文学/摄影@wenqing18973238谢谢您\n要做一辈子学生 莫负古圣贤，效历朝英雄。\n欢迎找我聊天",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 101,
+                "username": "wenqing18973238"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marxists.org/chinese/marx-e…",
+                "end": 23,
+                "expanded_url": "https://www.marxists.org/chinese/marx-engels2/index.htm",
+                "start": 0,
+                "url": "https://t.co/N36TQnD44j"
+              }
+            ]
+          }
+        },
+        "id": "1596405792315691008",
+        "is_identity_verified": false,
+        "location": "深圳邮政报刊亭",
+        "most_recent_tweet_id": "2115277483415306466",
+        "name": "御坂 O.o 雪春📕 （雪似梅花）爱这个世界nitrite",
+        "pinned_tweet_id": "2021104208767057922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596405792315691008/1770209952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998589009828917251/wJgv4WLO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1284,
+          "following_count": 697,
+          "like_count": 17390,
+          "listed_count": 8,
+          "media_count": 1434,
+          "tweet_count": 13320
+        },
+        "url": "https://t.co/N36TQnD44j",
+        "username": "0502railgun1949",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2115268033120031002",
+        "name": "AZ.",
+        "pinned_tweet_id": "2085780050759328158",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778090792390959104/-k1xKj1N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1002,
+          "following_count": 877,
+          "like_count": 8239,
+          "listed_count": 2,
+          "media_count": 297,
+          "tweet_count": 2147
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

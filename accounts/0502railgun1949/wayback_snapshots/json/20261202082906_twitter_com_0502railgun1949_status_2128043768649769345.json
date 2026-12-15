@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127639474326605824"
+      ],
+      "media_source_tweet_id": [
+        "2127684627158499791"
+      ]
+    },
+    "author_id": "1596405792315691008",
+    "conversation_id": "2128043768649769345",
+    "created_at": "2026-12-02T08:29:06.000Z",
+    "display_text_range": [
+      0,
+      124
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T09:29:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128043768649769345"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "969918798974345216",
+          "start": 3,
+          "username": "sivriikalemler"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/B17XpIaog6",
+          "end": 124,
+          "expanded_url": "https://x.com/sivriikalemler/status/2127684627158499791/photo/1",
+          "media_key": "3_2127639474326605824",
+          "start": 101,
+          "url": "https://t.co/B17XpIaog6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128043768649769345",
+    "lang": "tr",
+    "media_metadata": [
+      {
+        "media_key": "3_2127639474326605824"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 149
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127684627158499791",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sivriikalemler: \"Hasta bir topluma tamamen uyum sağlamış kişi, hasta bir kişidir.\"\n\n—Erich Fromm https://t.co/B17XpIaog6"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 802,
+        "media_key": "3_2127639474326605824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYbk1EVWEAAA1yl.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127639474326605824"
+          ],
+          "media_source_tweet_id": [
+            "2127684627158499791"
+          ]
+        },
+        "author_id": "1596405792315691008",
+        "conversation_id": "2128043768649769345",
+        "created_at": "2026-12-02T08:29:06.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T09:29:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128043768649769345"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "969918798974345216",
+              "start": 3,
+              "username": "sivriikalemler"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/B17XpIaog6",
+              "end": 124,
+              "expanded_url": "https://x.com/sivriikalemler/status/2127684627158499791/photo/1",
+              "media_key": "3_2127639474326605824",
+              "start": 101,
+              "url": "https://t.co/B17XpIaog6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128043768649769345",
+        "lang": "tr",
+        "media_metadata": [
+          {
+            "media_key": "3_2127639474326605824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 149
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127684627158499791",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sivriikalemler: \"Hasta bir topluma tamamen uyum sağlamış kişi, hasta bir kişidir.\"\n\n—Erich Fromm https://t.co/B17XpIaog6"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127639474326605824"
+          ]
+        },
+        "author_id": "969918798974345216",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to  marketing and advertiser agencies, publishers of magazines, newspapers, blogs, books",
+              "id": "1557697121477832705",
+              "name": "Publisher & News Business"
+            }
+          }
+        ],
+        "conversation_id": "2127684627158499791",
+        "created_at": "2026-12-01T08:42:00.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T09:42:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127684627158499791"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/B17XpIaog6",
+              "end": 104,
+              "expanded_url": "https://x.com/sivriikalemler/status/2127684627158499791/photo/1",
+              "media_key": "3_2127639474326605824",
+              "start": 81,
+              "url": "https://t.co/B17XpIaog6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127684627158499791",
+        "lang": "tr",
+        "media_metadata": [
+          {
+            "media_key": "3_2127639474326605824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 137,
+          "impression_count": 22671,
+          "like_count": 913,
+          "quote_count": 7,
+          "reply_count": 10,
+          "retweet_count": 149
+        },
+        "reply_settings": "everyone",
+        "text": "\"Hasta bir topluma tamamen uyum sağlamış kişi, hasta bir kişidir.\"\n\n—Erich Fromm https://t.co/B17XpIaog6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T07:31:03.000Z",
+        "description": "诗歌、海鸥、二十一只鸡骑兵\nMarxist/不登校/精神病学MAX/16years old/友跨/精神药品不懂的可以问我哦，但是要听医生的话/INTP/树洞树洞/对危机干预有一点点经验/诗歌/文学/摄影@wenqing18973238谢谢您\n要做一辈子学生 莫负古圣贤，效历朝英雄。\n欢迎找我聊天",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 101,
+                "username": "wenqing18973238"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marxists.org/chinese/marx-e…",
+                "end": 23,
+                "expanded_url": "https://www.marxists.org/chinese/marx-engels2/index.htm",
+                "start": 0,
+                "url": "https://t.co/N36TQnD44j"
+              }
+            ]
+          }
+        },
+        "id": "1596405792315691008",
+        "is_identity_verified": false,
+        "location": "深圳邮政报刊亭",
+        "most_recent_tweet_id": "2128043768649769345",
+        "name": "御坂 O.o 雪春📕 （雪似梅花）爱这个世界nitrite",
+        "pinned_tweet_id": "2021104208767057922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596405792315691008/1770209952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998589009828917251/wJgv4WLO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1293,
+          "following_count": 704,
+          "like_count": 18624,
+          "listed_count": 7,
+          "media_count": 1459,
+          "tweet_count": 13679
+        },
+        "url": "https://t.co/N36TQnD44j",
+        "username": "0502railgun1949",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-03-03T12:53:56.000Z",
+        "description": "Bazen küçük bir cümle kocaman bir kitabı okutur.\n\nYeni çıkan kitaplar ve yazarlar | Ücretli tanıtım ve reklam içerikleri paylaşılabilir.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "sites.google.com/view/kitaplard…",
+                "end": 23,
+                "expanded_url": "https://sites.google.com/view/kitaplardanalntlarsivriikaleml/ana-sayfa?read_current=1",
+                "start": 0,
+                "url": "https://t.co/AL49vPcYWU"
+              }
+            ]
+          }
+        },
+        "id": "969918798974345216",
+        "is_identity_verified": true,
+        "location": "Giresun | Tirebolu ",
+        "most_recent_tweet_id": "2128033173691097537",
+        "name": "Kitaplardan Alıntılar",
+        "pinned_tweet_id": "2116871908574781834",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/969918798974345216/1589800449",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1129805854860087296/aaWCrn6d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 763946,
+          "following_count": 28570,
+          "like_count": 710575,
+          "listed_count": 758,
+          "media_count": 15877,
+          "tweet_count": 31160
+        },
+        "url": "https://t.co/AL49vPcYWU",
+        "username": "sivriikalemler",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

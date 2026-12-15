@@ -1,0 +1,345 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596405792315691008",
+    "conversation_id": "2126228405868015649",
+    "created_at": "2026-11-27T08:15:30.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T09:15:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126228405868015649"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 5,
+          "id": "1720665183188922368",
+          "start": 0,
+          "username": "grok"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/YuehuaSomnioru…",
+          "end": 84,
+          "expanded_url": "https://twitter.com/YuehuaSomniorum/status/2126220021928218740",
+          "start": 61,
+          "url": "https://t.co/VgKOScUBJ5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126228405868015649",
+    "in_reply_to_user_id": "1720665183188922368",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126220021928218740",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@grok\n\n 根据我账号的全部推文和回复分析我的性别气质并根据我性别气质的独特性进行打分，满分100分我可以得到多少分 https://t.co/VgKOScUBJ5"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596405792315691008",
+        "conversation_id": "2126228405868015649",
+        "created_at": "2026-11-27T08:15:30.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:15:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126228405868015649"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 5,
+              "id": "1720665183188922368",
+              "start": 0,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/YuehuaSomnioru…",
+              "end": 84,
+              "expanded_url": "https://twitter.com/YuehuaSomniorum/status/2126220021928218740",
+              "start": 61,
+              "url": "https://t.co/VgKOScUBJ5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126228405868015649",
+        "in_reply_to_user_id": "1720665183188922368",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126220021928218740",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@grok\n\n 根据我账号的全部推文和回复分析我的性别气质并根据我性别气质的独特性进行打分，满分100分我可以得到多少分 https://t.co/VgKOScUBJ5"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060481041413124096",
+        "conversation_id": "2126220021928218740",
+        "created_at": "2026-11-27T07:42:11.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T08:42:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126220021928218740"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 5,
+              "id": "1720665183188922368",
+              "start": 0,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/hyewwe/status/…",
+              "end": 83,
+              "expanded_url": "https://twitter.com/hyewwe/status/2126149363395187135",
+              "start": 60,
+              "url": "https://t.co/VExXbTeHzX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126220021928218740",
+        "in_reply_to_user_id": "1720665183188922368",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 40,
+          "like_count": 4,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126149363395187135",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@grok\n 根据我账号的全部推文和回复分析我的性别气质并根据我性别气质的独特性进行打分，满分100分我可以得到多少分 https://t.co/VExXbTeHzX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T07:31:03.000Z",
+        "description": "诗歌、海鸥、二十一只鸡骑兵\nMarxist/不登校/精神病学MAX/16years old/友跨/精神药品不懂的可以问我哦，但是要听医生的话/INTP/树洞树洞/对危机干预有一点点经验/诗歌/文学/摄影@wenqing18973238谢谢您\n要做一辈子学生 莫负古圣贤，效历朝英雄。\n欢迎找我聊天",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 101,
+                "username": "wenqing18973238"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marxists.org/chinese/marx-e…",
+                "end": 23,
+                "expanded_url": "https://www.marxists.org/chinese/marx-engels2/index.htm",
+                "start": 0,
+                "url": "https://t.co/N36TQnD44j"
+              }
+            ]
+          }
+        },
+        "id": "1596405792315691008",
+        "is_identity_verified": false,
+        "location": "深圳邮政报刊亭",
+        "most_recent_tweet_id": "2126228405868015649",
+        "name": "御坂 O.o 雪春📕 （雪似梅花）爱这个世界nitrite",
+        "pinned_tweet_id": "2021104208767057922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596405792315691008/1770209952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998589009828917251/wJgv4WLO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1290,
+          "following_count": 703,
+          "like_count": 18514,
+          "listed_count": 8,
+          "media_count": 1457,
+          "tweet_count": 13641
+        },
+        "url": "https://t.co/N36TQnD44j",
+        "username": "0502railgun1949",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126228422393246097",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9454141,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 8279,
+          "media_count": 4113162,
+          "tweet_count": 152621648
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-29T21:59:09.000Z",
+        "description": "毋畏幻梦｜这里是月華（Somniorum），网络寄生虫，里人格@kai_somniorum｜喜欢ACGN｜摆烂耍废文科生｜选择性互fo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 45,
+                "start": 31,
+                "username": "kai_somniorum"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yuehuasomniorum.blogspot.com",
+                "end": 23,
+                "expanded_url": "https://yuehuasomniorum.blogspot.com/",
+                "start": 0,
+                "url": "https://t.co/QceRqfybAx"
+              }
+            ]
+          }
+        },
+        "id": "2060481041413124096",
+        "is_identity_verified": false,
+        "location": "临月特别区",
+        "most_recent_tweet_id": "2126221341854753201",
+        "name": "月華冬廿壹",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060481041413124096/1792292353",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124299142055014400/HXaqJm3d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 323,
+          "following_count": 471,
+          "like_count": 57981,
+          "listed_count": 0,
+          "media_count": 1285,
+          "tweet_count": 6584
+        },
+        "url": "https://t.co/QceRqfybAx",
+        "username": "YuehuaSomniorum",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

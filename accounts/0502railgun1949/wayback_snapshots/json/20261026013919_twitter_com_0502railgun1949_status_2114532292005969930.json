@@ -1,0 +1,424 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596405792315691008",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Chairman of the Japanese Communist Party, Shii Kazuo (志位 和夫)",
+          "id": "915301560585879552",
+          "name": "Shii Kazuo"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "Chairman of the Japanese Communist Party, Shii Kazuo (志位 和夫)",
+          "id": "915301560585879552",
+          "name": "Shii Kazuo"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Chairman of the Japanese Communist Party, Shii Kazuo (志位 和夫)",
+          "id": "915301560585879552",
+          "name": "Shii Kazuo"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      }
+    ],
+    "conversation_id": "2114532292005969930",
+    "created_at": "2026-10-26T01:39:19.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T02:39:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114532292005969930"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1409223888",
+          "start": 3,
+          "username": "shiikazuo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114532292005969930",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2324
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114145717963161900",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shiikazuo: あるＡＩにマルクス『ゴータ綱領批判』に関するデータを求めたところ、間違った回答をしてきた。指摘すると帳尻を合わせるため、何とマルクスのドイツ語のテキストを改竄して回答してきた。最後は改竄を認めて謝罪したがＡＩはこういう動きもする。ＡＩを使いこなすに…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596405792315691008",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Chairman of the Japanese Communist Party, Shii Kazuo (志位 和夫)",
+              "id": "915301560585879552",
+              "name": "Shii Kazuo"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Chairman of the Japanese Communist Party, Shii Kazuo (志位 和夫)",
+              "id": "915301560585879552",
+              "name": "Shii Kazuo"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Chairman of the Japanese Communist Party, Shii Kazuo (志位 和夫)",
+              "id": "915301560585879552",
+              "name": "Shii Kazuo"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2114532292005969930",
+        "created_at": "2026-10-26T01:39:19.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T02:39:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114532292005969930"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1409223888",
+              "start": 3,
+              "username": "shiikazuo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114532292005969930",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2324
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114145717963161900",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shiikazuo: あるＡＩにマルクス『ゴータ綱領批判』に関するデータを求めたところ、間違った回答をしてきた。指摘すると帳尻を合わせるため、何とマルクスのドイツ語のテキストを改竄して回答してきた。最後は改竄を認めて謝罪したがＡＩはこういう動きもする。ＡＩを使いこなすに…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1409223888",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Chairman of the Japanese Communist Party, Shii Kazuo (志位 和夫)",
+              "id": "915301560585879552",
+              "name": "Shii Kazuo"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Chairman of the Japanese Communist Party, Shii Kazuo (志位 和夫)",
+              "id": "915301560585879552",
+              "name": "Shii Kazuo"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Chairman of the Japanese Communist Party, Shii Kazuo (志位 和夫)",
+              "id": "915301560585879552",
+              "name": "Shii Kazuo"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2114145717963161900",
+        "created_at": "2026-10-25T00:03:12.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T01:03:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114145717963161900"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114145717963161900",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 489,
+          "impression_count": 252035,
+          "like_count": 6820,
+          "quote_count": 286,
+          "reply_count": 248,
+          "retweet_count": 2324
+        },
+        "reply_settings": "everyone",
+        "text": "あるＡＩにマルクス『ゴータ綱領批判』に関するデータを求めたところ、間違った回答をしてきた。指摘すると帳尻を合わせるため、何とマルクスのドイツ語のテキストを改竄して回答してきた。最後は改竄を認めて謝罪したがＡＩはこういう動きもする。ＡＩを使いこなすには人間が力をつけねばならない。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T07:31:03.000Z",
+        "description": "诗歌、海鸥、二十一只鸡骑兵\nMarxist/不登校/精神病学MAX/16years old/友跨/精神药品不懂的可以问我哦，但是要听医生的话/INTP/树洞树洞/对危机干预有一点点经验/诗歌/文学/摄影@wenqing18973238谢谢您\n要做一辈子学生 莫负古圣贤，效历朝英雄。\n欢迎找我聊天",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 101,
+                "username": "wenqing18973238"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marxists.org/chinese/marx-e…",
+                "end": 23,
+                "expanded_url": "https://www.marxists.org/chinese/marx-engels2/index.htm",
+                "start": 0,
+                "url": "https://t.co/N36TQnD44j"
+              }
+            ]
+          }
+        },
+        "id": "1596405792315691008",
+        "is_identity_verified": false,
+        "location": "深圳邮政报刊亭",
+        "most_recent_tweet_id": "2114532292005969930",
+        "name": "御坂 O.o 雪春📕 （雪似梅花）爱这个世界nitrite",
+        "pinned_tweet_id": "2021104208767057922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596405792315691008/1770209952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998589009828917251/wJgv4WLO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1280,
+          "following_count": 692,
+          "like_count": 17332,
+          "listed_count": 8,
+          "media_count": 1432,
+          "tweet_count": 13284
+        },
+        "url": "https://t.co/N36TQnD44j",
+        "username": "0502railgun1949",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-05-07T02:32:41.000Z",
+        "description": "日本共産党議長の志位和夫です。力をあわせて一緒に政治を変えましょう。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "shii.gr.jp",
+                "end": 23,
+                "expanded_url": "http://www.shii.gr.jp/",
+                "start": 0,
+                "url": "https://t.co/clcAOKtYIS"
+              }
+            ]
+          }
+        },
+        "id": "1409223888",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114522403179237617",
+        "name": "志位和夫",
+        "pinned_tweet_id": "1921348012875330039",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/3624876884/b16d250401cc357c5be9859f7ba3db8f_normal.jpeg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 257942,
+          "following_count": 14,
+          "like_count": 376,
+          "listed_count": 3610,
+          "media_count": 2025,
+          "tweet_count": 12863
+        },
+        "url": "https://t.co/clcAOKtYIS",
+        "username": "shiikazuo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

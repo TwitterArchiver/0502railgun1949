@@ -1,0 +1,213 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596405792315691008",
+    "conversation_id": "2119043767995129958",
+    "created_at": "2026-11-07T13:09:39.000Z",
+    "display_text_range": [
+      15,
+      112
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T14:09:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119054676297740710"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2012536459266240512",
+          "start": 0,
+          "username": "Zhen_wusong10"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119054676297740710",
+    "in_reply_to_user_id": "2012536459266240512",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119043767995129958",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Zhen_wusong10 除了一直没有断绝的地方\n文化发展和表演的空间都是严格被限制的呀，包括传统文化\n你像广东潮汕福建那些游神之类的就能搞\n其他的只能被搬到体制内，或者说已经官方化的同质化的一定可以被允许的\n发展和表演"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2119043767995129958].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2119043767995129958",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2119043767995129958"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596405792315691008",
+        "conversation_id": "2119043767995129958",
+        "created_at": "2026-11-07T13:09:39.000Z",
+        "display_text_range": [
+          15,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T14:09:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119054676297740710"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2012536459266240512",
+              "start": 0,
+              "username": "Zhen_wusong10"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119054676297740710",
+        "in_reply_to_user_id": "2012536459266240512",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119043767995129958",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Zhen_wusong10 除了一直没有断绝的地方\n文化发展和表演的空间都是严格被限制的呀，包括传统文化\n你像广东潮汕福建那些游神之类的就能搞\n其他的只能被搬到体制内，或者说已经官方化的同质化的一定可以被允许的\n发展和表演"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T07:31:03.000Z",
+        "description": "诗歌、海鸥、二十一只鸡骑兵\nMarxist/不登校/精神病学MAX/16years old/友跨/精神药品不懂的可以问我哦，但是要听医生的话/INTP/树洞树洞/对危机干预有一点点经验/诗歌/文学/摄影@wenqing18973238谢谢您\n要做一辈子学生 莫负古圣贤，效历朝英雄。\n欢迎找我聊天",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 101,
+                "username": "wenqing18973238"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marxists.org/chinese/marx-e…",
+                "end": 23,
+                "expanded_url": "https://www.marxists.org/chinese/marx-engels2/index.htm",
+                "start": 0,
+                "url": "https://t.co/N36TQnD44j"
+              }
+            ]
+          }
+        },
+        "id": "1596405792315691008",
+        "is_identity_verified": false,
+        "location": "深圳邮政报刊亭",
+        "most_recent_tweet_id": "2119054676297740710",
+        "name": "御坂 O.o 雪春📕 （雪似梅花）爱这个世界nitrite",
+        "pinned_tweet_id": "2021104208767057922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596405792315691008/1770209952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998589009828917251/wJgv4WLO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1284,
+          "following_count": 700,
+          "like_count": 17817,
+          "listed_count": 8,
+          "media_count": 1439,
+          "tweet_count": 13449
+        },
+        "url": "https://t.co/N36TQnD44j",
+        "username": "0502railgun1949",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-17T14:44:35.000Z",
+        "description": "本垢:@wu_daonan\n政治推文请注意\n\nアイコンは日野あかねです\n無言フォロー失礼します",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 3,
+                "username": "wu_daonan"
+              }
+            ]
+          }
+        },
+        "id": "2012536459266240512",
+        "is_identity_verified": false,
+        "location": "Chi/Eng/Kor/Jap/Rus/Viet (???)",
+        "most_recent_tweet_id": "2119046992206934164",
+        "name": "吴淞道南",
+        "pinned_tweet_id": "2066042270877659636",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2012536459266240512/1793870853",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118287869563527168/z0XIv7yM_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 23,
+          "following_count": 65,
+          "like_count": 181,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 101
+        },
+        "url": "",
+        "username": "Zhen_wusong10",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

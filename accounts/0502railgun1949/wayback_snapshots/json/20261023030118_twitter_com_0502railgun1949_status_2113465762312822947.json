@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2113113644624191488"
+      ],
+      "media_source_tweet_id": [
+        "2113314444121939972"
+      ]
+    },
+    "author_id": "1596405792315691008",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2113465762312822947",
+    "created_at": "2026-10-23T03:01:18.000Z",
+    "display_text_range": [
+      0,
+      152
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T04:01:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113465762312822947"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/6gVESyu2su",
+          "end": 152,
+          "expanded_url": "https://x.com/whyyoutouzhele/status/2113314444121939972/video/1",
+          "media_key": "13_2113113644624191488",
+          "start": 129,
+          "url": "https://t.co/6gVESyu2su"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113465762312822947",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2113113644624191488"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "根據我看工廠的經歷，事實上這種現象非常普遍\n哪怕是衝壓能切斷厚金屬的都一樣，手指斷了手斷了都是很正常的事，聽說過很多了案例了，這種很多是記件，會自己延長上班時間的\n疲勞發生風險的概率也往上走\n像有毒有害的也是不上防護直接上啊，為什麼銲錫的工資高就是這個原因 https://t.co/6gVESyu2su"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 16500,
+        "height": 1042,
+        "media_key": "13_2113113644624191488",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2113113644624191488/img/AfNR6OJYrMW56onr.jpg",
+        "public_metrics": {
+          "view_count": 47837
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113113644624191488/vid/avc1/320x578/qVyhO8DHtpmo09Ft.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113113644624191488/vid/avc1/480x868/KCsI_JTKHt1T8vpu.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113113644624191488/vid/avc1/576x1042/KgPfbwaTXjIgzlav.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2113113644624191488/pl/Y5QwyQh-7f6G16IF.m3u8?v=cfc"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113113644624191488"
+          ],
+          "media_source_tweet_id": [
+            "2113314444121939972"
+          ]
+        },
+        "author_id": "1596405792315691008",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2113465762312822947",
+        "created_at": "2026-10-23T03:01:18.000Z",
+        "display_text_range": [
+          0,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T04:01:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113465762312822947"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6gVESyu2su",
+              "end": 152,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2113314444121939972/video/1",
+              "media_key": "13_2113113644624191488",
+              "start": 129,
+              "url": "https://t.co/6gVESyu2su"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113465762312822947",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2113113644624191488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "根據我看工廠的經歷，事實上這種現象非常普遍\n哪怕是衝壓能切斷厚金屬的都一樣，手指斷了手斷了都是很正常的事，聽說過很多了案例了，這種很多是記件，會自己延長上班時間的\n疲勞發生風險的概率也往上走\n像有毒有害的也是不上防護直接上啊，為什麼銲錫的工資高就是這個原因 https://t.co/6gVESyu2su"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113113644624191488"
+          ]
+        },
+        "author_id": "1260553941714186241",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2113314444121939972",
+        "created_at": "2026-10-22T17:00:01.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T18:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113314444121939972"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yrd2Vyemew",
+              "end": 160,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2113314444121939972/video/1",
+              "media_key": "13_2113113644624191488",
+              "start": 137,
+              "url": "https://t.co/yrd2Vyemew"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113314444121939972",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2113113644624191488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "工人反复伸手进冲压模具，网友：“运气最差那天能日入百万”\n\n10月19日，一段抖音工厂作业视频中，一名工人反复将双手伸进冲压模具区域取放金属工件，收回双手后，设备随即下压。\n视频配文：“人工全自动化厉害不”。\n\n网友留言：\n“我记得这种机器不应该是双手按按钮才能下落吗？”\n“运气最差那天能日入百万”\n“谁说chinese不爱极限运动的？”\n“会不会太安全了”"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 52,
+          "impression_count": 77904,
+          "like_count": 310,
+          "quote_count": 4,
+          "reply_count": 23,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "工人反复伸手进冲压模具，网友：“运气最差那天能日入百万”\n\n10月19日，一段抖音工厂作业视频中，一名工人反复将双手伸进冲压模具区域取放金属工件，收回双手后，设备随即下压。\n视频配文：“人工全自动化厉害不”。\n\n网友留言：\n“我记得这种机器不应该是双手按按钮才能下落吗？” https://t.co/yrd2Vyemew"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T07:31:03.000Z",
+        "description": "诗歌、海鸥、二十一只鸡骑兵\nMarxist/不登校/精神病学MAX/16years old/友跨/精神药品不懂的可以问我哦，但是要听医生的话/INTP/树洞树洞/对危机干预有一点点经验/诗歌/文学/摄影@wenqing18973238谢谢您\n要做一辈子学生 莫负古圣贤，效历朝英雄。\n欢迎找我聊天",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 101,
+                "username": "wenqing18973238"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marxists.org/chinese/marx-e…",
+                "end": 23,
+                "expanded_url": "https://www.marxists.org/chinese/marx-engels2/index.htm",
+                "start": 0,
+                "url": "https://t.co/N36TQnD44j"
+              }
+            ]
+          }
+        },
+        "id": "1596405792315691008",
+        "is_identity_verified": false,
+        "location": "深圳邮政报刊亭",
+        "most_recent_tweet_id": "2113465762312822947",
+        "name": "御坂 O.o 雪春📕 （雪似梅花）爱这个世界nitrite",
+        "pinned_tweet_id": "2021104208767057922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596405792315691008/1770209952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998589009828917251/wJgv4WLO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1282,
+          "following_count": 692,
+          "like_count": 17284,
+          "listed_count": 8,
+          "media_count": 1432,
+          "tweet_count": 13249
+        },
+        "url": "https://t.co/N36TQnD44j",
+        "username": "0502railgun1949",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

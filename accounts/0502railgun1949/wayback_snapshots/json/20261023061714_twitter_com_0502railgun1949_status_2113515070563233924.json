@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596405792315691008",
+    "conversation_id": "2113407243215667260",
+    "created_at": "2026-10-23T06:17:14.000Z",
+    "display_text_range": [
+      10,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T07:17:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113515070563233924"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2095425512508420096",
+          "start": 0,
+          "username": "nylttp5z"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113515070563233924",
+    "in_reply_to_user_id": "2095425512508420096",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113407243215667260",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nylttp5z 都可以吧，我或許對跨女的身分有獨特的認同"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596405792315691008",
+        "conversation_id": "2113407243215667260",
+        "created_at": "2026-10-23T06:17:14.000Z",
+        "display_text_range": [
+          10,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T07:17:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113515070563233924"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2095425512508420096",
+              "start": 0,
+              "username": "nylttp5z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113515070563233924",
+        "in_reply_to_user_id": "2095425512508420096",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113407243215667260",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nylttp5z 都可以吧，我或許對跨女的身分有獨特的認同"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2095425512508420096",
+        "conversation_id": "2113407243215667260",
+        "created_at": "2026-10-22T23:08:46.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T00:08:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113407243215667260"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113407243215667260",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1186,
+          "like_count": 25,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "想知道跨妹们在跟人交流的时候是更希望无性化交流还是被当女性还是当跨女\n我跟人聊天基本都是当女性或者无性化\n但是似乎也有人更愿意被作为跨女这个身份单独看待的样子"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T07:31:03.000Z",
+        "description": "诗歌、海鸥、二十一只鸡骑兵\nMarxist/不登校/精神病学MAX/16years old/友跨/精神药品不懂的可以问我哦，但是要听医生的话/INTP/树洞树洞/对危机干预有一点点经验/诗歌/文学/摄影@wenqing18973238谢谢您\n要做一辈子学生 莫负古圣贤，效历朝英雄。\n欢迎找我聊天",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 101,
+                "username": "wenqing18973238"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marxists.org/chinese/marx-e…",
+                "end": 23,
+                "expanded_url": "https://www.marxists.org/chinese/marx-engels2/index.htm",
+                "start": 0,
+                "url": "https://t.co/N36TQnD44j"
+              }
+            ]
+          }
+        },
+        "id": "1596405792315691008",
+        "is_identity_verified": false,
+        "location": "深圳邮政报刊亭",
+        "most_recent_tweet_id": "2113515070563233924",
+        "name": "御坂 O.o 雪春📕 （雪似梅花）爱这个世界nitrite",
+        "pinned_tweet_id": "2021104208767057922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596405792315691008/1770209952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998589009828917251/wJgv4WLO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1282,
+          "following_count": 693,
+          "like_count": 17295,
+          "listed_count": 8,
+          "media_count": 1432,
+          "tweet_count": 13260
+        },
+        "url": "https://t.co/N36TQnD44j",
+        "username": "0502railgun1949",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-03T08:21:30.000Z",
+        "description": "20+｜希望路过的你能幸福☆\n生理女但不完全顺/不喜欢性别论/多体\n中性恋(会对具有非二元气质/性别的人产生吸引)\n喜欢跨但是不敢交朋友怕失礼\n社交笨蛋也想找对象()不喜欢男的喜欢跨女同\n伪百/4i💕，是1",
+        "id": "2095425512508420096",
+        "is_identity_verified": false,
+        "location": "大阪",
+        "most_recent_tweet_id": "2113514312174371096",
+        "name": "黒野",
+        "pinned_tweet_id": "2111049959051338127",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2095425512508420096/1788611221",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111105346316156929/GHGRvxcw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 93,
+          "following_count": 8,
+          "like_count": 944,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 384
+        },
+        "url": "",
+        "username": "nylttp5z",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

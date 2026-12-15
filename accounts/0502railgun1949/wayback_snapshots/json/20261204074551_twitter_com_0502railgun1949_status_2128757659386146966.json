@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596405792315691008",
+    "conversation_id": "2128741205878214821",
+    "created_at": "2026-12-04T07:45:51.000Z",
+    "display_text_range": [
+      14,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T08:45:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128757659386146966"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2089714668269125632",
+          "start": 0,
+          "username": "Fuzzy_Crunch"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128757659386146966",
+    "in_reply_to_user_id": "2089714668269125632",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128741205878214821",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Fuzzy_Crunch 好喜欢这个"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596405792315691008",
+        "conversation_id": "2128741205878214821",
+        "created_at": "2026-12-04T07:45:51.000Z",
+        "display_text_range": [
+          14,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T08:45:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128757659386146966"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2089714668269125632",
+              "start": 0,
+              "username": "Fuzzy_Crunch"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128757659386146966",
+        "in_reply_to_user_id": "2089714668269125632",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128741205878214821",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Fuzzy_Crunch 好喜欢这个"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2089714668269125632",
+        "conversation_id": "2128741205878214821",
+        "created_at": "2026-12-04T06:40:28.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T07:40:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128741205878214821"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128741205878214821",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 85,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "恍然大悟，其实采石的前奏很简单"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T07:31:03.000Z",
+        "description": "诗歌、海鸥、二十一只鸡骑兵\nMarxist/不登校/精神病学MAX/16years old/友跨/精神药品不懂的可以问我哦，但是要听医生的话/INTP/树洞树洞/对危机干预有一点点经验/诗歌/文学/摄影@wenqing18973238谢谢您\n要做一辈子学生 莫负古圣贤，效历朝英雄。\n欢迎找我聊天",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 101,
+                "username": "wenqing18973238"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marxists.org/chinese/marx-e…",
+                "end": 23,
+                "expanded_url": "https://www.marxists.org/chinese/marx-engels2/index.htm",
+                "start": 0,
+                "url": "https://t.co/N36TQnD44j"
+              }
+            ]
+          }
+        },
+        "id": "1596405792315691008",
+        "is_identity_verified": false,
+        "location": "深圳邮政报刊亭",
+        "most_recent_tweet_id": "2128757659386146966",
+        "name": "御坂 O.o 雪春📕 （雪似梅花）爱这个世界nitrite",
+        "pinned_tweet_id": "2021104208767057922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596405792315691008/1770209952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998589009828917251/wJgv4WLO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1296,
+          "following_count": 709,
+          "like_count": 18720,
+          "listed_count": 7,
+          "media_count": 1463,
+          "tweet_count": 13712
+        },
+        "url": "https://t.co/N36TQnD44j",
+        "username": "0502railgun1949",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-18T14:04:21.000Z",
+        "description": "koyory | INTP-T 5w4 | Non-Binary | Aro(?)Ace | 贝斯2023.12 吉他2026.3\n回推初衷：看梦限大MewType\n厌恶争执不善言说，对人际关系不抱期待，本账号旨在记录分享自己感兴趣的事情\n爱听嚼土、硬摇、前摇、布鲁斯儿、独立摇滚/民谣、非“技术流”的Fusion",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/cxg9coxjyy6xdh…",
+                "end": 23,
+                "expanded_url": "https://marshmallow-qa.com/cxg9coxjyy6xdhn?t=58Hod0&utm_medium=url_text&utm_source=promotion",
+                "start": 0,
+                "url": "https://t.co/ffcRywXrO7"
+              }
+            ]
+          }
+        },
+        "id": "2089714668269125632",
+        "is_identity_verified": false,
+        "location": "Cotton Doll Custom Shop™",
+        "most_recent_tweet_id": "2128751658146676972",
+        "name": "MyGOdeth（看过BCNR ver.）",
+        "pinned_tweet_id": "2089721998570074251",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089714668269125632/1791322291",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125219665546993665/AQD6PbYp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 108,
+          "following_count": 268,
+          "like_count": 9686,
+          "listed_count": 0,
+          "media_count": 286,
+          "tweet_count": 3950
+        },
+        "url": "https://t.co/ffcRywXrO7",
+        "username": "Fuzzy_Crunch",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

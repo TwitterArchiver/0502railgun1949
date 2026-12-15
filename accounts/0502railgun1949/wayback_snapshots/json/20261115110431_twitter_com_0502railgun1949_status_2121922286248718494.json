@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596405792315691008",
+    "conversation_id": "2121888762078912896",
+    "created_at": "2026-11-15T11:04:31.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T12:04:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121922286248718494"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2089714668269125632",
+          "start": 0,
+          "username": "Fuzzy_Crunch"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121922286248718494",
+    "in_reply_to_user_id": "2089714668269125632",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121898188168990739",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Fuzzy_Crunch 喂你吃"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596405792315691008",
+        "conversation_id": "2121888762078912896",
+        "created_at": "2026-11-15T11:04:31.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T12:04:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121922286248718494"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2089714668269125632",
+              "start": 0,
+              "username": "Fuzzy_Crunch"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121922286248718494",
+        "in_reply_to_user_id": "2089714668269125632",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121898188168990739",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Fuzzy_Crunch 喂你吃"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2089714668269125632",
+        "conversation_id": "2121888762078912896",
+        "created_at": "2026-11-15T09:28:45.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T10:28:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121898188168990739"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1596405792315691008",
+              "start": 0,
+              "username": "0502railgun1949"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121898188168990739",
+        "in_reply_to_user_id": "1596405792315691008",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121888762078912896",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0502railgun1949 沃野药"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T07:31:03.000Z",
+        "description": "诗歌、海鸥、二十一只鸡骑兵\nMarxist/不登校/精神病学MAX/16years old/友跨/精神药品不懂的可以问我哦，但是要听医生的话/INTP/树洞树洞/对危机干预有一点点经验/诗歌/文学/摄影@wenqing18973238谢谢您\n要做一辈子学生 莫负古圣贤，效历朝英雄。\n欢迎找我聊天",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 101,
+                "username": "wenqing18973238"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marxists.org/chinese/marx-e…",
+                "end": 23,
+                "expanded_url": "https://www.marxists.org/chinese/marx-engels2/index.htm",
+                "start": 0,
+                "url": "https://t.co/N36TQnD44j"
+              }
+            ]
+          }
+        },
+        "id": "1596405792315691008",
+        "is_identity_verified": false,
+        "location": "深圳邮政报刊亭",
+        "most_recent_tweet_id": "2121922286248718494",
+        "name": "御坂 O.o 雪春📕 （雪似梅花）爱这个世界nitrite",
+        "pinned_tweet_id": "2021104208767057922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596405792315691008/1770209952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998589009828917251/wJgv4WLO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1289,
+          "following_count": 700,
+          "like_count": 18123,
+          "listed_count": 8,
+          "media_count": 1443,
+          "tweet_count": 13534
+        },
+        "url": "https://t.co/N36TQnD44j",
+        "username": "0502railgun1949",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-18T14:04:21.000Z",
+        "description": "koyory | INTP-T 5w4 | Non-Binary | Aro(?)Ace | 贝斯2023.12 吉他2026.3\n回推初衷：看梦限大MewType\n\nI took my shirt off in the yard...",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "loureed.it/LR_tab/tabs/il…",
+                "end": 23,
+                "expanded_url": "https://www.loureed.it/LR_tab/tabs/ill_be_your_mirror.html",
+                "start": 0,
+                "url": "https://t.co/HAxgfCO48D"
+              }
+            ]
+          }
+        },
+        "id": "2089714668269125632",
+        "is_identity_verified": false,
+        "location": "Cotton Doll Custom Shop",
+        "most_recent_tweet_id": "2121910187997155400",
+        "name": "The Glow, Pt.335",
+        "pinned_tweet_id": "2089721998570074251",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089714668269125632/1791322291",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121868160907481089/TemiYXQ9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 80,
+          "following_count": 231,
+          "like_count": 6714,
+          "listed_count": 0,
+          "media_count": 220,
+          "tweet_count": 2831
+        },
+        "url": "https://t.co/HAxgfCO48D",
+        "username": "Fuzzy_Crunch",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

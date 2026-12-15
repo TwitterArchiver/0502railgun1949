@@ -1,0 +1,415 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596405792315691008",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Philosophy",
+          "id": "1047111740322865153",
+          "name": "Philosophy"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Philosophy",
+          "id": "1047111740322865153",
+          "name": "Philosophy"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1278093262406815744",
+          "name": "Fields of study"
+        }
+      }
+    ],
+    "conversation_id": "2113558697184301468",
+    "created_at": "2026-10-23T09:10:36.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T10:10:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113558697184301468"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Iwanamishoten/…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/Iwanamishoten/status/2113532157981593984",
+          "start": 5,
+          "url": "https://t.co/XMYvHAeebt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113558697184301468",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113532157981593984",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "来日方长 https://t.co/XMYvHAeebt"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1919,
+        "media_key": "3_2113532153040621568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVTGS5NaUAAkTY2.jpg",
+        "width": 1187
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596405792315691008",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Philosophy",
+              "id": "1047111740322865153",
+              "name": "Philosophy"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Philosophy",
+              "id": "1047111740322865153",
+              "name": "Philosophy"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1278093262406815744",
+              "name": "Fields of study"
+            }
+          }
+        ],
+        "conversation_id": "2113558697184301468",
+        "created_at": "2026-10-23T09:10:36.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T10:10:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113558697184301468"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Iwanamishoten/…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/Iwanamishoten/status/2113532157981593984",
+              "start": 5,
+              "url": "https://t.co/XMYvHAeebt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113558697184301468",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113532157981593984",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "来日方长 https://t.co/XMYvHAeebt"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113532153040621568"
+          ]
+        },
+        "author_id": "202999529",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Philosophy",
+              "id": "1047111740322865153",
+              "name": "Philosophy"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Philosophy",
+              "id": "1047111740322865153",
+              "name": "Philosophy"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1278093262406815744",
+              "name": "Fields of study"
+            }
+          }
+        ],
+        "conversation_id": "2113532157981593984",
+        "created_at": "2026-10-23T07:25:08.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T08:25:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113532157981593984"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "現代思想を代表するマルクス主義理論家か，妻を殺めた狂気の人か．知られざるアルチュセールの哲学． 市田　良彦 著",
+              "display_url": "iwnm.jp/431738",
+              "end": 137,
+              "expanded_url": "https://iwnm.jp/431738",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2113532200344023040/8Tj-0fA6?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2113532200344023040/8Tj-0fA6?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 114,
+              "status": 200,
+              "title": "ルイ・アルチュセール／市田　良彦｜岩波新書 - 岩波書店",
+              "unwound_url": "https://www.iwanami.co.jp/book/b374923.html",
+              "url": "https://t.co/KmKlqgoSbw"
+            },
+            {
+              "display_url": "pic.x.com/uxmz2La6WV",
+              "end": 161,
+              "expanded_url": "https://x.com/Iwanamishoten/status/2113532157981593984/photo/1",
+              "media_key": "3_2113532153040621568",
+              "start": 138,
+              "url": "https://t.co/uxmz2La6WV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113532157981593984",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2113532153040621568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 3693,
+          "like_count": 43,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "今日は、フランスの哲学者、ルイ・アルチュセールの命日（1990年）。\n現代思想を代表するマルクス主義理論家か、妻を殺めた狂気の人か。光と闇の落差がもたらす眩暈のなかに哲学者は姿をくらます。\n\n市田良彦「ルイ・アルチュセール』☞ https://t.co/KmKlqgoSbw https://t.co/uxmz2La6WV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T07:31:03.000Z",
+        "description": "诗歌、海鸥、二十一只鸡骑兵\nMarxist/不登校/精神病学MAX/16years old/友跨/精神药品不懂的可以问我哦，但是要听医生的话/INTP/树洞树洞/对危机干预有一点点经验/诗歌/文学/摄影@wenqing18973238谢谢您\n要做一辈子学生 莫负古圣贤，效历朝英雄。\n欢迎找我聊天",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 101,
+                "username": "wenqing18973238"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marxists.org/chinese/marx-e…",
+                "end": 23,
+                "expanded_url": "https://www.marxists.org/chinese/marx-engels2/index.htm",
+                "start": 0,
+                "url": "https://t.co/N36TQnD44j"
+              }
+            ]
+          }
+        },
+        "id": "1596405792315691008",
+        "is_identity_verified": false,
+        "location": "深圳邮政报刊亭",
+        "most_recent_tweet_id": "2113558697184301468",
+        "name": "御坂 O.o 雪春📕 （雪似梅花）爱这个世界nitrite",
+        "pinned_tweet_id": "2021104208767057922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596405792315691008/1770209952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998589009828917251/wJgv4WLO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1282,
+          "following_count": 693,
+          "like_count": 17298,
+          "listed_count": 8,
+          "media_count": 1432,
+          "tweet_count": 13264
+        },
+        "url": "https://t.co/N36TQnD44j",
+        "username": "0502railgun1949",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-10-15T09:07:43.000Z",
+        "description": "1913年創業の総合出版社です。岩波文庫、岩波新書、人文書、自然科学書、児童書、広辞苑を含む辞典など。問い、考えることを世の人々と共にするため、学術研究、思想、文学、芸術等の人間の創造活動の成果を広く伝えていきます。ご質問はメールにてお願いいたします。☞ twitter_adあっとまーくhttps://t.co/yuT8uV3KlW",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "iwanami.co.jp",
+                "end": 167,
+                "expanded_url": "http://iwanami.co.jp",
+                "start": 144,
+                "url": "https://t.co/yuT8uV3KlW"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "iwanami.co.jp",
+                "end": 23,
+                "expanded_url": "https://www.iwanami.co.jp/",
+                "start": 0,
+                "url": "https://t.co/6P1RVi90RP"
+              }
+            ]
+          }
+        },
+        "id": "202999529",
+        "is_identity_verified": false,
+        "location": "東京都千代田区",
+        "most_recent_tweet_id": "2113532157981593984",
+        "name": "岩波書店",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/202999529/1528816241",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1006700956753391618/IULr04UU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 157106,
+          "following_count": 1186,
+          "like_count": 75894,
+          "listed_count": 3764,
+          "media_count": 19983,
+          "tweet_count": 71684
+        },
+        "url": "https://t.co/6P1RVi90RP",
+        "username": "Iwanamishoten",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

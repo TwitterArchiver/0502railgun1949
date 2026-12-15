@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596405792315691008",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Family and Life Stages",
+          "id": "864925500627484672",
+          "name": "Family and life stages"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Dads",
+          "id": "847545883637891072",
+          "name": "Fatherhood"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Dads",
+          "id": "847545883637891072",
+          "name": "Fatherhood"
+        }
+      }
+    ],
+    "conversation_id": "2118629975888924861",
+    "created_at": "2026-11-06T09:02:03.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T10:02:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118629975888924861"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/BRoscente16182…",
+          "end": 99,
+          "expanded_url": "https://twitter.com/BRoscente16182/status/2107855762513146192",
+          "start": 76,
+          "url": "https://t.co/Q7ofkVGvR3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118629975888924861",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107855762513146192",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "中國可是有木兰替父从军的故事的\n而且ftm社会接纳度高，引起不穩定的可能比較低\nMtf被社會排斥深,容易形成抱團取暖的民間組織,這是對他們來說有威脅的 https://t.co/Q7ofkVGvR3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1708,
+        "media_key": "3_2107855751696015360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUCbo2Wa4AA1fLu.jpg",
+        "width": 1439
+      },
+      {
+        "height": 3003,
+        "media_key": "3_2107855757068869632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUCbpKXaIAAH4BL.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596405792315691008",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Family and Life Stages",
+              "id": "864925500627484672",
+              "name": "Family and life stages"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Dads",
+              "id": "847545883637891072",
+              "name": "Fatherhood"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Dads",
+              "id": "847545883637891072",
+              "name": "Fatherhood"
+            }
+          }
+        ],
+        "conversation_id": "2118629975888924861",
+        "created_at": "2026-11-06T09:02:03.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T10:02:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118629975888924861"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/BRoscente16182…",
+              "end": 99,
+              "expanded_url": "https://twitter.com/BRoscente16182/status/2107855762513146192",
+              "start": 76,
+              "url": "https://t.co/Q7ofkVGvR3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118629975888924861",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107855762513146192",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "中國可是有木兰替父从军的故事的\n而且ftm社会接纳度高，引起不穩定的可能比較低\nMtf被社會排斥深,容易形成抱團取暖的民間組織,這是對他們來說有威脅的 https://t.co/Q7ofkVGvR3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107855751696015360",
+            "3_2107855757068869632"
+          ]
+        },
+        "author_id": "1823653604508520449",
+        "conversation_id": "2107855762513146192",
+        "created_at": "2026-10-07T15:29:10.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T16:29:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107855762513146192"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7mnTPzqRt9",
+              "end": 155,
+              "expanded_url": "https://x.com/BRoscente16182/status/2107855762513146192/photo/1",
+              "media_key": "3_2107855751696015360",
+              "start": 132,
+              "url": "https://t.co/7mnTPzqRt9"
+            },
+            {
+              "display_url": "pic.x.com/7mnTPzqRt9",
+              "end": 155,
+              "expanded_url": "https://x.com/BRoscente16182/status/2107855762513146192/photo/1",
+              "media_key": "3_2107855757068869632",
+              "start": 132,
+              "url": "https://t.co/7mnTPzqRt9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107855762513146192",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107855751696015360"
+          },
+          {
+            "media_key": "3_2107855757068869632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2823,
+          "like_count": 26,
+          "quote_count": 3,
+          "reply_count": 2,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "好像知道为什么X上MTF多FTM少了...\n因为墙内ftm完全可以公开讨论并交友，甚至在贴吧上还有吧....而MTF在墙内只能以“男娘”“药娘”这些泛指来代替称呼，这样的模糊化称呼感觉只会加重对于跨女圈的误解，同时也间接导致了偏见，这对于跨女圈我觉得是极不公平的 https://t.co/7mnTPzqRt9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T07:31:03.000Z",
+        "description": "诗歌、海鸥、二十一只鸡骑兵\nMarxist/不登校/精神病学MAX/16years old/友跨/精神药品不懂的可以问我哦，但是要听医生的话/INTP/树洞树洞/对危机干预有一点点经验/诗歌/文学/摄影@wenqing18973238谢谢您\n要做一辈子学生 莫负古圣贤，效历朝英雄。\n欢迎找我聊天",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 101,
+                "username": "wenqing18973238"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marxists.org/chinese/marx-e…",
+                "end": 23,
+                "expanded_url": "https://www.marxists.org/chinese/marx-engels2/index.htm",
+                "start": 0,
+                "url": "https://t.co/N36TQnD44j"
+              }
+            ]
+          }
+        },
+        "id": "1596405792315691008",
+        "is_identity_verified": false,
+        "location": "深圳邮政报刊亭",
+        "most_recent_tweet_id": "2118629975888924861",
+        "name": "御坂 O.o 雪春📕 （雪似梅花）爱这个世界nitrite",
+        "pinned_tweet_id": "2021104208767057922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596405792315691008/1770209952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998589009828917251/wJgv4WLO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1283,
+          "following_count": 696,
+          "like_count": 17727,
+          "listed_count": 8,
+          "media_count": 1436,
+          "tweet_count": 13427
+        },
+        "url": "https://t.co/N36TQnD44j",
+        "username": "0502railgun1949",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-14T09:31:36.000Z",
+        "description": "友跨/非mtf/生理男/G/非圈/重抑/双相/不传播负能量/不自残不od不自杀",
+        "id": "1823653604508520449",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118616596591804806",
+        "name": "Nescopura",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1823653604508520449/1791195173",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062096200556568576/5KqfqZ0y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 54,
+          "following_count": 68,
+          "like_count": 1305,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 170
+        },
+        "url": "",
+        "username": "BRoscente16182",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

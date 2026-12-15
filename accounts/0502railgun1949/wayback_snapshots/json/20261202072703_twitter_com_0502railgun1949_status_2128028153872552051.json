@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596405792315691008",
+    "conversation_id": "2128028153872552051",
+    "created_at": "2026-12-02T07:27:03.000Z",
+    "display_text_range": [
+      0,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T08:27:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128028153872552051"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/dormant192/sta…",
+          "end": 45,
+          "expanded_url": "https://twitter.com/dormant192/status/2127761552011120710",
+          "start": 22,
+          "url": "https://t.co/EwiCLoxzcV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128028153872552051",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127761552011120710",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "现在就在吃🍬.....\n能变的话还是太好了 https://t.co/EwiCLoxzcV"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596405792315691008",
+        "conversation_id": "2128028153872552051",
+        "created_at": "2026-12-02T07:27:03.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T08:27:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128028153872552051"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/dormant192/sta…",
+              "end": 45,
+              "expanded_url": "https://twitter.com/dormant192/status/2127761552011120710",
+              "start": 22,
+              "url": "https://t.co/EwiCLoxzcV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128028153872552051",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127761552011120710",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "现在就在吃🍬.....\n能变的话还是太好了 https://t.co/EwiCLoxzcV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "poll_ids": [
+            "2127761550270488577"
+          ]
+        },
+        "author_id": "1816666810026283008",
+        "conversation_id": "2127761552011120710",
+        "created_at": "2026-12-01T13:47:40.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T14:47:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127761552011120710"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127761552011120710",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1695,
+          "like_count": 23,
+          "quote_count": 1,
+          "reply_count": 11,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "让我们实际一些：\n假如有一种药物，能把你的身体变成你想要的样子，包括内脏器官什么的，但代价是你需要一直服用它。\n你会选择服用这种药物吗？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T07:31:03.000Z",
+        "description": "诗歌、海鸥、二十一只鸡骑兵\nMarxist/不登校/精神病学MAX/16years old/友跨/精神药品不懂的可以问我哦，但是要听医生的话/INTP/树洞树洞/对危机干预有一点点经验/诗歌/文学/摄影@wenqing18973238谢谢您\n要做一辈子学生 莫负古圣贤，效历朝英雄。\n欢迎找我聊天",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 101,
+                "username": "wenqing18973238"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marxists.org/chinese/marx-e…",
+                "end": 23,
+                "expanded_url": "https://www.marxists.org/chinese/marx-engels2/index.htm",
+                "start": 0,
+                "url": "https://t.co/N36TQnD44j"
+              }
+            ]
+          }
+        },
+        "id": "1596405792315691008",
+        "is_identity_verified": false,
+        "location": "深圳邮政报刊亭",
+        "most_recent_tweet_id": "2128028153872552051",
+        "name": "御坂 O.o 雪春📕 （雪似梅花）爱这个世界nitrite",
+        "pinned_tweet_id": "2021104208767057922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596405792315691008/1770209952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998589009828917251/wJgv4WLO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1293,
+          "following_count": 704,
+          "like_count": 18613,
+          "listed_count": 7,
+          "media_count": 1459,
+          "tweet_count": 13676
+        },
+        "url": "https://t.co/N36TQnD44j",
+        "username": "0502railgun1949",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-26T02:48:38.000Z",
+        "description": "🏳️‍⚧️无证有糖 | 未含糖 | 家暴党 | 极度焦虑 | 查成分互fo | 不见证 | 高三在读\n主业：学生 | 副业：野生服务器运维\n\n幻想着自己幻想着正在幻想着的事情\n\n若通过tg与我联系，请说明来自于x并提供您的用户名，十分感谢",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/ovidian1st",
+                "end": 23,
+                "expanded_url": "https://t.me/ovidian1st",
+                "start": 0,
+                "url": "https://t.co/FWmjVMOSsu"
+              }
+            ]
+          }
+        },
+        "id": "1816666810026283008",
+        "is_identity_verified": false,
+        "location": "null",
+        "most_recent_tweet_id": "2127992873190912374",
+        "name": "Malsa🍥",
+        "pinned_tweet_id": "2127449866372882473",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1816666810026283008/1793009130",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073429282760822784/Ql7Y64It_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 347,
+          "following_count": 473,
+          "like_count": 5852,
+          "listed_count": 0,
+          "media_count": 50,
+          "tweet_count": 847
+        },
+        "url": "https://t.co/FWmjVMOSsu",
+        "username": "dormant192",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

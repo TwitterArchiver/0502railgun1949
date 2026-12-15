@@ -1,0 +1,536 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112465927568842753"
+      ],
+      "media_source_tweet_id": [
+        "2112465951342129163"
+      ]
+    },
+    "author_id": "1596405792315691008",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Photography",
+          "id": "847869714860605440",
+          "name": "Photography"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Photography",
+          "id": "847869714860605440",
+          "name": "Photography"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1301495654007545863",
+          "name": "Analog photography"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1367132140811415552",
+          "name": "Street photography"
+        }
+      }
+    ],
+    "conversation_id": "2114253309741797592",
+    "created_at": "2026-10-25T07:10:44.000Z",
+    "display_text_range": [
+      0,
+      88
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T08:10:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114253309741797592"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 38,
+          "start": 20,
+          "tag": "streetphotography"
+        },
+        {
+          "end": 64,
+          "start": 39,
+          "tag": "blackandwhitephotography"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1535959265391038466",
+          "start": 3,
+          "username": "Rorochan__2001"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/CKj4mclYoU",
+          "end": 88,
+          "expanded_url": "https://x.com/Rorochan__2001/status/2112465951342129163/photo/1",
+          "media_key": "3_2112465927568842753",
+          "start": 65,
+          "url": "https://t.co/CKj4mclYoU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114253309741797592",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2112465927568842753"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112465951342129163",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Rorochan__2001: #streetphotography #blackandwhitephotography https://t.co/CKj4mclYoU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2112465927568842753",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVD8kZzbYAEc5kU.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112465927568842753"
+          ],
+          "media_source_tweet_id": [
+            "2112465951342129163"
+          ]
+        },
+        "author_id": "1596405792315691008",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Photography",
+              "id": "847869714860605440",
+              "name": "Photography"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Photography",
+              "id": "847869714860605440",
+              "name": "Photography"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1301495654007545863",
+              "name": "Analog photography"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1367132140811415552",
+              "name": "Street photography"
+            }
+          }
+        ],
+        "conversation_id": "2114253309741797592",
+        "created_at": "2026-10-25T07:10:44.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T08:10:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114253309741797592"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 38,
+              "start": 20,
+              "tag": "streetphotography"
+            },
+            {
+              "end": 64,
+              "start": 39,
+              "tag": "blackandwhitephotography"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1535959265391038466",
+              "start": 3,
+              "username": "Rorochan__2001"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/CKj4mclYoU",
+              "end": 88,
+              "expanded_url": "https://x.com/Rorochan__2001/status/2112465951342129163/photo/1",
+              "media_key": "3_2112465927568842753",
+              "start": 65,
+              "url": "https://t.co/CKj4mclYoU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114253309741797592",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2112465927568842753"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112465951342129163",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Rorochan__2001: #streetphotography #blackandwhitephotography https://t.co/CKj4mclYoU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112465927568842753"
+          ]
+        },
+        "author_id": "1535959265391038466",
+        "community_id": "1521055120082956288",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Photography",
+              "id": "847869714860605440",
+              "name": "Photography"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Photography",
+              "id": "847869714860605440",
+              "name": "Photography"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1301495654007545863",
+              "name": "Analog photography"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1367132140811415552",
+              "name": "Street photography"
+            }
+          }
+        ],
+        "conversation_id": "2112465951342129163",
+        "created_at": "2026-10-20T08:48:25.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T09:48:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112465951342129163"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 18,
+              "start": 0,
+              "tag": "streetphotography"
+            },
+            {
+              "end": 44,
+              "start": 19,
+              "tag": "blackandwhitephotography"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/CKj4mclYoU",
+              "end": 68,
+              "expanded_url": "https://x.com/Rorochan__2001/status/2112465951342129163/photo/1",
+              "media_key": "3_2112465927568842753",
+              "start": 45,
+              "url": "https://t.co/CKj4mclYoU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112465951342129163",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2112465927568842753"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 351,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "#streetphotography #blackandwhitephotography https://t.co/CKj4mclYoU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T07:31:03.000Z",
+        "description": "诗歌、海鸥、二十一只鸡骑兵\nMarxist/不登校/精神病学MAX/16years old/友跨/精神药品不懂的可以问我哦，但是要听医生的话/INTP/树洞树洞/对危机干预有一点点经验/诗歌/文学/摄影@wenqing18973238谢谢您\n要做一辈子学生 莫负古圣贤，效历朝英雄。\n欢迎找我聊天",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 101,
+                "username": "wenqing18973238"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marxists.org/chinese/marx-e…",
+                "end": 23,
+                "expanded_url": "https://www.marxists.org/chinese/marx-engels2/index.htm",
+                "start": 0,
+                "url": "https://t.co/N36TQnD44j"
+              }
+            ]
+          }
+        },
+        "id": "1596405792315691008",
+        "is_identity_verified": false,
+        "location": "深圳邮政报刊亭",
+        "most_recent_tweet_id": "2114253309741797592",
+        "name": "御坂 O.o 雪春📕 （雪似梅花）爱这个世界nitrite",
+        "pinned_tweet_id": "2021104208767057922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596405792315691008/1770209952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998589009828917251/wJgv4WLO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1281,
+          "following_count": 692,
+          "like_count": 17324,
+          "listed_count": 8,
+          "media_count": 1432,
+          "tweet_count": 13273
+        },
+        "url": "https://t.co/N36TQnD44j",
+        "username": "0502railgun1949",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-12T12:16:58.000Z",
+        "description": "🏳️‍⚧️☮️📷🎞️📚 モノクロ写真を愛する彼女／愛拍黑白照的她 ┋街歩き撮影／路上観察者┇B&W with EOS-1 Series & Зенит-12сд ┇Digital & Film┇もっと知る／瞭解更多關於我 @Rorochan___2001",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 127,
+                "start": 111,
+                "username": "Rorochan___2001"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "flickr.com/photos/hongche…",
+                "end": 23,
+                "expanded_url": "https://www.flickr.com/photos/hongchen_lee/",
+                "start": 0,
+                "url": "https://t.co/oSRrnFvWUx"
+              }
+            ]
+          }
+        },
+        "id": "1535959265391038466",
+        "is_identity_verified": false,
+        "location": "「像面距離44mm」",
+        "most_recent_tweet_id": "2113913462669934815",
+        "name": "Rorochan_2001 辰辰酱 Official.",
+        "pinned_tweet_id": "2078756815693582612",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1535959265391038466/1777204104",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048341809819258880/RoY_00DG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1333,
+          "following_count": 1057,
+          "like_count": 31711,
+          "listed_count": 3,
+          "media_count": 142,
+          "tweet_count": 6964
+        },
+        "url": "https://t.co/oSRrnFvWUx",
+        "username": "Rorochan__2001",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

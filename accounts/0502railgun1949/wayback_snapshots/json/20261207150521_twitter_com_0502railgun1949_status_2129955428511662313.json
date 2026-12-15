@@ -1,0 +1,348 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2129904559317258240"
+      ],
+      "media_source_tweet_id": [
+        "2129909790172201363"
+      ]
+    },
+    "author_id": "1596405792315691008",
+    "conversation_id": "2129955428511662313",
+    "created_at": "2026-12-07T15:05:21.000Z",
+    "display_text_range": [
+      0,
+      85
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T16:05:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129955428511662313"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1260553941714186241",
+          "start": 3,
+          "username": "whyyoutouzhele"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Gr6GmqpWtv",
+          "end": 85,
+          "expanded_url": "https://x.com/whyyoutouzhele/status/2129909790172201363/video/1",
+          "media_key": "13_2129904559317258240",
+          "start": 62,
+          "url": "https://t.co/Gr6GmqpWtv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129955428511662313",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2129904559317258240"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 34
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129909790172201363",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @whyyoutouzhele: 网友投稿\n12月6日，初雪。\n清华大学紫荆操场上，学生们聚集在一起合唱《国际歌》。 https://t.co/Gr6GmqpWtv"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 59604,
+        "height": 720,
+        "media_key": "13_2129904559317258240",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129904559317258240/img/1dxKgAV4TQTeMta6.jpg",
+        "public_metrics": {
+          "view_count": 82425
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129904559317258240/vid/avc1/480x270/RfgNq_Kk5Ikc980n.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129904559317258240/vid/avc1/640x360/gOrcnKRd6ju9bWOn.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129904559317258240/vid/avc1/1280x720/8liMO0fiMLMmTUx-.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2129904559317258240/pl/CPz9iuup4sRl88Ao.m3u8?v=27c"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129904559317258240"
+          ],
+          "media_source_tweet_id": [
+            "2129909790172201363"
+          ]
+        },
+        "author_id": "1596405792315691008",
+        "conversation_id": "2129955428511662313",
+        "created_at": "2026-12-07T15:05:21.000Z",
+        "display_text_range": [
+          0,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T16:05:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129955428511662313"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1260553941714186241",
+              "start": 3,
+              "username": "whyyoutouzhele"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Gr6GmqpWtv",
+              "end": 85,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2129909790172201363/video/1",
+              "media_key": "13_2129904559317258240",
+              "start": 62,
+              "url": "https://t.co/Gr6GmqpWtv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129955428511662313",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2129904559317258240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 34
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129909790172201363",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @whyyoutouzhele: 网友投稿\n12月6日，初雪。\n清华大学紫荆操场上，学生们聚集在一起合唱《国际歌》。 https://t.co/Gr6GmqpWtv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129904559317258240"
+          ]
+        },
+        "author_id": "1260553941714186241",
+        "conversation_id": "2129909790172201363",
+        "created_at": "2026-12-07T12:04:00.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T13:04:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129909790172201363"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Gr6GmqpWtv",
+              "end": 65,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2129909790172201363/video/1",
+              "media_key": "13_2129904559317258240",
+              "start": 42,
+              "url": "https://t.co/Gr6GmqpWtv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129909790172201363",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2129904559317258240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 158,
+          "impression_count": 243879,
+          "like_count": 914,
+          "quote_count": 10,
+          "reply_count": 82,
+          "retweet_count": 34
+        },
+        "reply_settings": "everyone",
+        "text": "网友投稿\n12月6日，初雪。\n清华大学紫荆操场上，学生们聚集在一起合唱《国际歌》。 https://t.co/Gr6GmqpWtv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T07:31:03.000Z",
+        "description": "诗歌、海鸥、二十一只鸡骑兵\nMarxist/不登校/精神病学MAX/16years old/友跨/精神药品不懂的可以问我哦，但是要听医生的话/INTP/树洞树洞/对危机干预有一点点经验/诗歌/文学/摄影@wenqing18973238谢谢您\n要做一辈子学生 莫负古圣贤，效历朝英雄。\n欢迎找我聊天",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 101,
+                "username": "wenqing18973238"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marxists.org/chinese/marx-e…",
+                "end": 23,
+                "expanded_url": "https://www.marxists.org/chinese/marx-engels2/index.htm",
+                "start": 0,
+                "url": "https://t.co/N36TQnD44j"
+              }
+            ]
+          }
+        },
+        "id": "1596405792315691008",
+        "is_identity_verified": false,
+        "location": "深圳邮政报刊亭",
+        "most_recent_tweet_id": "2129955428511662313",
+        "name": "御坂 O.o 雪春📕 （雪似梅花）爱这个世界nitrite",
+        "pinned_tweet_id": "2021104208767057922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596405792315691008/1770209952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998589009828917251/wJgv4WLO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1299,
+          "following_count": 714,
+          "like_count": 18865,
+          "listed_count": 7,
+          "media_count": 1465,
+          "tweet_count": 13737
+        },
+        "url": "https://t.co/N36TQnD44j",
+        "username": "0502railgun1949",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-13T12:54:20.000Z",
+        "description": "投稿私信\n或：https://t.co/318DKi0R0h\n邮箱投稿： lilaoshitougao@gmail.com \n你看那通天的巨塔，每时每刻都有人往下跳。我小时候不懂，以为那是雪花",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "telegram.me/chinese_dissid…",
+                "end": 30,
+                "expanded_url": "http://telegram.me/chinese_dissidents_manager_bot",
+                "start": 7,
+                "url": "https://t.co/318DKi0R0h"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/lilaoshibushin…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/lilaoshibushinilaoshi",
+                "start": 0,
+                "url": "https://t.co/ipj3YpuAQW"
+              }
+            ]
+          }
+        },
+        "id": "1260553941714186241",
+        "is_identity_verified": false,
+        "location": "偷乐星球",
+        "most_recent_tweet_id": "2129954091942199725",
+        "name": "李老师不是你老师",
+        "pinned_tweet_id": "2125926580216033348",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1260553941714186241/1650306568",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004720683905904640/8ZEZs67v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2280191,
+          "following_count": 1089,
+          "like_count": 10889,
+          "listed_count": 8995,
+          "media_count": 58139,
+          "tweet_count": 65633
+        },
+        "url": "https://t.co/ipj3YpuAQW",
+        "username": "whyyoutouzhele",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

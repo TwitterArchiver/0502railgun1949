@@ -1,0 +1,279 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596405792315691008",
+    "conversation_id": "2120115018356162920",
+    "created_at": "2026-11-10T13:08:23.000Z",
+    "display_text_range": [
+      25,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T14:08:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120141518573039919"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2048047043600617472",
+          "start": 0,
+          "username": "Ainoz_a148"
+        },
+        {
+          "end": 24,
+          "id": "2095140136342425600",
+          "start": 12,
+          "username": "YuuteEngles"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120141518573039919",
+    "in_reply_to_user_id": "2048047043600617472",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120119490566672848",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ainoz_a148 @YuuteEngles 冲锋衣比较好用"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596405792315691008",
+        "conversation_id": "2120115018356162920",
+        "created_at": "2026-11-10T13:08:23.000Z",
+        "display_text_range": [
+          25,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T14:08:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120141518573039919"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2048047043600617472",
+              "start": 0,
+              "username": "Ainoz_a148"
+            },
+            {
+              "end": 24,
+              "id": "2095140136342425600",
+              "start": 12,
+              "username": "YuuteEngles"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120141518573039919",
+        "in_reply_to_user_id": "2048047043600617472",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120119490566672848",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ainoz_a148 @YuuteEngles 冲锋衣比较好用"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048047043600617472",
+        "conversation_id": "2120115018356162920",
+        "created_at": "2026-11-10T11:40:51.000Z",
+        "display_text_range": [
+          13,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T12:40:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120119490566672848"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2095140136342425600",
+              "start": 0,
+              "username": "YuuteEngles"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120119490566672848",
+        "in_reply_to_user_id": "2095140136342425600",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120115018356162920",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YuuteEngles 是的，而且是湿冷\n你不会以为，穿的多就没事了吧？（）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T07:31:03.000Z",
+        "description": "诗歌、海鸥、二十一只鸡骑兵\nMarxist/不登校/精神病学MAX/16years old/友跨/精神药品不懂的可以问我哦，但是要听医生的话/INTP/树洞树洞/对危机干预有一点点经验/诗歌/文学/摄影@wenqing18973238谢谢您\n要做一辈子学生 莫负古圣贤，效历朝英雄。\n欢迎找我聊天",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 101,
+                "username": "wenqing18973238"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marxists.org/chinese/marx-e…",
+                "end": 23,
+                "expanded_url": "https://www.marxists.org/chinese/marx-engels2/index.htm",
+                "start": 0,
+                "url": "https://t.co/N36TQnD44j"
+              }
+            ]
+          }
+        },
+        "id": "1596405792315691008",
+        "is_identity_verified": false,
+        "location": "深圳邮政报刊亭",
+        "most_recent_tweet_id": "2120141518573039919",
+        "name": "御坂 O.o 雪春📕 （雪似梅花）爱这个世界nitrite",
+        "pinned_tweet_id": "2021104208767057922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596405792315691008/1770209952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998589009828917251/wJgv4WLO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1285,
+          "following_count": 697,
+          "like_count": 17943,
+          "listed_count": 8,
+          "media_count": 1441,
+          "tweet_count": 13480
+        },
+        "url": "https://t.co/N36TQnD44j",
+        "username": "0502railgun1949",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-25T14:32:14.000Z",
+        "description": "穷尽一生的是对未来的无尽展望。\n2009.11｜高二 物化技",
+        "id": "2048047043600617472",
+        "is_identity_verified": false,
+        "location": "浙江 绍兴",
+        "most_recent_tweet_id": "2120141532020068727",
+        "name": "決明子Ainoz",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048047043600617472/1793164476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117912778774306816/Toy6rCkf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 171,
+          "following_count": 307,
+          "like_count": 5515,
+          "listed_count": 0,
+          "media_count": 108,
+          "tweet_count": 928
+        },
+        "url": "",
+        "username": "Ainoz_a148",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-02T13:22:31.000Z",
+        "description": "郁迭，很不高兴为您服务w\n是一个懒懒的夜猫紫\n喜欢一切可爱的东西，和毛茸茸\n喜欢认识可爱的有意思的人和贴贴\n捉到窝了可以骚扰啦",
+        "id": "2095140136342425600",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120115213324480668",
+        "name": "雨宫鈴~",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2095140136342425600/1790863502",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095140531974311936/j5-vqebK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29,
+          "following_count": 180,
+          "like_count": 776,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 219
+        },
+        "url": "",
+        "username": "YuuteEngles",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

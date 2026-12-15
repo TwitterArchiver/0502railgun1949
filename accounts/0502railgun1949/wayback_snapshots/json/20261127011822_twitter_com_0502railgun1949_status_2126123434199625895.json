@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596405792315691008",
+    "conversation_id": "2125987437126234577",
+    "created_at": "2026-11-27T01:18:22.000Z",
+    "display_text_range": [
+      12,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T02:18:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126123434199625895"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2048047043600617472",
+          "start": 0,
+          "username": "Ainoz_a148"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126123434199625895",
+    "in_reply_to_user_id": "2048047043600617472",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125987437126234577",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ainoz_a148 生日快乐"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125987426095247360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYEGTNFasAA4A3R.jpg",
+        "width": 1196
+      },
+      {
+        "height": 1986,
+        "media_key": "3_2125987426103681024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYEGTNHbYAAIzSW.jpg",
+        "width": 1206
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125987426107879424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYEGTNIbcAAcEG2.jpg",
+        "width": 1194
+      },
+      {
+        "height": 1521,
+        "media_key": "3_2125987426086871040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYEGTNDa4AAlZ1F.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596405792315691008",
+        "conversation_id": "2125987437126234577",
+        "created_at": "2026-11-27T01:18:22.000Z",
+        "display_text_range": [
+          12,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T02:18:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126123434199625895"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2048047043600617472",
+              "start": 0,
+              "username": "Ainoz_a148"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126123434199625895",
+        "in_reply_to_user_id": "2048047043600617472",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125987437126234577",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ainoz_a148 生日快乐"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125987426095247360",
+            "3_2125987426103681024",
+            "3_2125987426107879424",
+            "3_2125987426086871040"
+          ]
+        },
+        "author_id": "2048047043600617472",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125987437126234577",
+        "created_at": "2026-11-26T16:17:58.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T17:17:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125987437126234577"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BoetKEXbaK",
+              "end": 81,
+              "expanded_url": "https://x.com/Ainoz_a148/status/2125987437126234577/photo/1",
+              "media_key": "3_2125987426095247360",
+              "start": 58,
+              "url": "https://t.co/BoetKEXbaK"
+            },
+            {
+              "display_url": "pic.x.com/BoetKEXbaK",
+              "end": 81,
+              "expanded_url": "https://x.com/Ainoz_a148/status/2125987437126234577/photo/2",
+              "media_key": "3_2125987426103681024",
+              "start": 58,
+              "url": "https://t.co/BoetKEXbaK"
+            },
+            {
+              "display_url": "pic.x.com/BoetKEXbaK",
+              "end": 81,
+              "expanded_url": "https://x.com/Ainoz_a148/status/2125987437126234577/photo/3",
+              "media_key": "3_2125987426107879424",
+              "start": 58,
+              "url": "https://t.co/BoetKEXbaK"
+            },
+            {
+              "display_url": "pic.x.com/BoetKEXbaK",
+              "end": 81,
+              "expanded_url": "https://x.com/Ainoz_a148/status/2125987437126234577/photo/4",
+              "media_key": "3_2125987426086871040",
+              "start": 58,
+              "url": "https://t.co/BoetKEXbaK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125987437126234577",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125987426095247360"
+          },
+          {
+            "media_key": "3_2125987426103681024"
+          },
+          {
+            "media_key": "3_2125987426107879424"
+          },
+          {
+            "media_key": "3_2125987426086871040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 785,
+          "like_count": 47,
+          "quote_count": 0,
+          "reply_count": 36,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "说起来今天好像是我的生日……正好没有睡着，零点就收到了祝福……都记得我的生日啊，真的很感动于这样一群可爱的朋友们啊 https://t.co/BoetKEXbaK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T07:31:03.000Z",
+        "description": "诗歌、海鸥、二十一只鸡骑兵\nMarxist/不登校/精神病学MAX/16years old/友跨/精神药品不懂的可以问我哦，但是要听医生的话/INTP/树洞树洞/对危机干预有一点点经验/诗歌/文学/摄影@wenqing18973238谢谢您\n要做一辈子学生 莫负古圣贤，效历朝英雄。\n欢迎找我聊天",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 101,
+                "username": "wenqing18973238"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marxists.org/chinese/marx-e…",
+                "end": 23,
+                "expanded_url": "https://www.marxists.org/chinese/marx-engels2/index.htm",
+                "start": 0,
+                "url": "https://t.co/N36TQnD44j"
+              }
+            ]
+          }
+        },
+        "id": "1596405792315691008",
+        "is_identity_verified": false,
+        "location": "深圳邮政报刊亭",
+        "most_recent_tweet_id": "2126123434199625895",
+        "name": "御坂 O.o 雪春📕 （雪似梅花）爱这个世界nitrite",
+        "pinned_tweet_id": "2021104208767057922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596405792315691008/1770209952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998589009828917251/wJgv4WLO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1291,
+          "following_count": 703,
+          "like_count": 18507,
+          "listed_count": 8,
+          "media_count": 1456,
+          "tweet_count": 13639
+        },
+        "url": "https://t.co/N36TQnD44j",
+        "username": "0502railgun1949",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-25T14:32:14.000Z",
+        "description": "奋六世之余烈。\n2009.11｜高二 物化技",
+        "id": "2048047043600617472",
+        "is_identity_verified": false,
+        "location": "浙江 绍兴",
+        "most_recent_tweet_id": "2126112297672487328",
+        "name": "決明子Ainoz",
+        "pinned_tweet_id": "2124852729034186866",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048047043600617472/1793164476",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123953755733528576/ZVMObEWU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 330,
+          "following_count": 449,
+          "like_count": 9529,
+          "listed_count": 0,
+          "media_count": 138,
+          "tweet_count": 1564
+        },
+        "url": "",
+        "username": "Ainoz_a148",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

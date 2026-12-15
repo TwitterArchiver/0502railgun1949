@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1596405792315691008",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Science",
+          "id": "854692455005921281",
+          "name": "Science"
+        }
+      }
+    ],
+    "conversation_id": "2130101175370514524",
+    "created_at": "2026-12-08T00:44:30.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T01:44:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130101175370514524"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1664859019830517760",
+          "start": 3,
+          "username": "kagurazakachiyo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130101175370514524",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130036454088954065",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kagurazakachiyo: 新高考那个选科，一开始表面上说是鼓励学生多元化学习的，但是一开始只限物理或者化学还好，文科相关专业全部不限也就算了\n24年选科改了很傻逼，就是全部限物化，绝大部分专业跟化学八竿子打不着的关系还硬要学化学，和物理不沾边的专业也要学物理，你…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596405792315691008",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2130101175370514524",
+        "created_at": "2026-12-08T00:44:30.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T01:44:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130101175370514524"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1664859019830517760",
+              "start": 3,
+              "username": "kagurazakachiyo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130101175370514524",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130036454088954065",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kagurazakachiyo: 新高考那个选科，一开始表面上说是鼓励学生多元化学习的，但是一开始只限物理或者化学还好，文科相关专业全部不限也就算了\n24年选科改了很傻逼，就是全部限物化，绝大部分专业跟化学八竿子打不着的关系还硬要学化学，和物理不沾边的专业也要学物理，你…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1664859019830517760",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2130036454088954065",
+        "created_at": "2026-12-07T20:27:19.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T21:27:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130036454088954065"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/kagurazakachiy…",
+              "end": 164,
+              "expanded_url": "https://twitter.com/kagurazakachiyo/status/2130033119290122316",
+              "start": 141,
+              "url": "https://t.co/AcQAgPRi3Q"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130036454088954065",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 95,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130033119290122316",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "新高考那个选科，一开始表面上说是鼓励学生多元化学习的，但是一开始只限物理或者化学还好，文科相关专业全部不限也就算了\n24年选科改了很傻逼，就是全部限物化，绝大部分专业跟化学八竿子打不着的关系还硬要学化学，和物理不沾边的专业也要学物理，你这不还是文理分科吗，最后就做到了把试卷改难了 https://t.co/AcQAgPRi3Q"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T07:31:03.000Z",
+        "description": "诗歌、海鸥、二十一只鸡骑兵\nMarxist/不登校/精神病学MAX/16years old/友跨/精神药品不懂的可以问我哦，但是要听医生的话/INTP/树洞树洞/对危机干预有一点点经验/诗歌/文学/摄影@wenqing18973238谢谢您\n要做一辈子学生 莫负古圣贤，效历朝英雄。\n欢迎找我聊天",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 101,
+                "username": "wenqing18973238"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marxists.org/chinese/marx-e…",
+                "end": 23,
+                "expanded_url": "https://www.marxists.org/chinese/marx-engels2/index.htm",
+                "start": 0,
+                "url": "https://t.co/N36TQnD44j"
+              }
+            ]
+          }
+        },
+        "id": "1596405792315691008",
+        "is_identity_verified": false,
+        "location": "深圳邮政报刊亭",
+        "most_recent_tweet_id": "2130101175370514524",
+        "name": "御坂 O.o 雪春📕 （雪似梅花）爱这个世界nitrite",
+        "pinned_tweet_id": "2021104208767057922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1596405792315691008/1770209952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998589009828917251/wJgv4WLO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1299,
+          "following_count": 714,
+          "like_count": 18875,
+          "listed_count": 7,
+          "media_count": 1465,
+          "tweet_count": 13739
+        },
+        "url": "https://t.co/N36TQnD44j",
+        "username": "0502railgun1949",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-03T04:58:45.000Z",
+        "description": "T﹏T不要误取关拉黑我",
+        "id": "1664859019830517760",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130039924154061242",
+        "name": ".",
+        "pinned_tweet_id": "2006743217199566848",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1915057104655900672/y-wLPyZ5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1337,
+          "following_count": 2079,
+          "like_count": 39835,
+          "listed_count": 0,
+          "media_count": 151,
+          "tweet_count": 3303
+        },
+        "url": "",
+        "username": "kagurazakachiyo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
